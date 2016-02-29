@@ -6,7 +6,7 @@ This account can be locked to the databases which we are creating in the next st
 
 ### Lost&Found
 
-The SQL-Files can be found [here] (https://github.com/GiR-Zippo/Strawberry335/tree/master/sql/base), don't worry we need all of them.
+The SQL-Files can be found [here] (https://github.com/GiR-Zippo/Strawberry335/tree/master/sql/base) and we need all of them. ;)
 
 
 ### Setting up the databases
