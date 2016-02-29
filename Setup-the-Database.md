@@ -17,14 +17,45 @@ Lets start:
 
 `$mysql -u root -p`
 
-This will connect you to your databaseserver.
+This will connect you to your databaseserver, the output could look like this:
 
-Let's create some databases.
+`Enter 
+password:                                                                                                                                                           `
+`Welcome to the MariaDB monitor.  Commands end with ; or \g.                                                                                                               `
+
+`Your MariaDB connection id is 926`
+
+`Server version: 10.1.12-MariaDB-1~trusty mariadb.org binary distribution`
+
+
+`Copyright (c) 2000, 2016, Oracle, MariaDB Corporation Ab and others.`
+
+
+`Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.`
+
+
+`MariaDB [(none)]>`
+
+
+That's it we are in and can proceed with the next steps.
+
+* * *
+
+# Let's create some databases.
 
 
 `CREATE DATABASE AUTHDATABASE;`
 
 `CREATE DATABASE CHARACTERDATABASE;`
+
+`CREATE DATABASE LOGDATABASE;`
+
+`CREATE DATABASE LOGONDATABASE;`
+
+* * *
+
+# And now fill these with some data.
+
 
 
 `USE AUTHDATABASE;`
@@ -33,18 +64,20 @@ Let's create some databases.
 
 
 `USE CHARACTERDATABASE;`
+
 `\. characters_database.sql`
 
 
-USE LOGDATABASE;
+`USE LOGDATABASE;`
 
-\. log_database.sql
+`\. log_database.sql`
 
-CREATE DATABASE LOGONDATABASE;
 
-USE LOGONDATABASE;
+`USE LOGONDATABASE;`
 
-\. logon_database.sql`
+`\. logon_database.sql`
 
 TODO: Add the Worlddatabase.
 
+
+That's it. Your databases are installed.
